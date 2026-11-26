@@ -622,7 +622,7 @@ When referring specifically to the downloaded dataset, the AWS Registry of Open 
 
 **Deep Manish Bhatt**
 
-- GitHub: [deepmbhatt](https://github.com/deepmbhatt)
-- Email: deepmanishbhatt@gmail.com
+- GitHub: [Chaithanya K T](https://github.com/Chaithanyakt2004)
+- Email: chethuchaithanyakt@gmail.com
 
 Contributions, reproducibility improvements, deployment optimizations, and additional industrial datasets are welcome.
